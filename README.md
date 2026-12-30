@@ -28,16 +28,36 @@ It also feels the spark when you plug in, gets heavy eyelids when the battery is
 
 ## What else is in there
 
-Hover the notch and it opens. There are 23 features, and each has its own switch. Some of them:
+Hover the notch and it opens. There are 26 features, and each has its own switch. Some of them:
 
 - **Music**: what is playing, with previous, pause and next
 - **Calendar**: your next event and a Join button for the video call
 - **Focus timer**, a **quick timer** and **break reminders**
+- **Today**: up to five tasks. Tick them off or start a focus session for one. What is left stays for tomorrow
 - **File shelf**: drop files on the notch, drag them out later, or AirDrop them
 - **Claude Code**: up to three sessions, and whether one is working, done or waiting for you, once you have added the hook
 - **Microphone mute**, **sound output**, **color picker** and **keep awake**
 - **Battery, processor, memory, disk and network** at a glance
 - **Hide in video calls**: while a camera is on, the character stays away
+- **Your Week**: your focus time with a bar for each day, and a picture to share
+- **Dragon Lap**: a small dragon for big moments
+
+## Big moments get a dragon
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="pictures/dragon-still.webp">
+    <img src="pictures/dragon.webp" alt="A small red and gold dragon flies around the island while Dudu the monkey cheers on a rope" width="640">
+  </picture>
+</p>
+
+A new level, a finished focus session, New Year or Lunar New Year: a small dragon flies around the island for about seven seconds. At most every 20 minutes, and never during a focus session, in full screen or with Reduce Motion.
+
+## Your week as a picture
+
+<p align="center"><img src="pictures/week.png" alt="A picture made by Notchibi with sample numbers: Dudu with a party hat beside 8h 45m of focus, above a bar for each day" width="420"></p>
+
+Notchibi counts your finished focus sessions, Claude Code turns and glasses of water, and draws them with your character. You see the picture first, then copy, save or send it. The counts are only numbers and dates, and they stay on your Mac. The numbers here are samples.
 
 ## Fifty characters
 
