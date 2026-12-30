@@ -1,0 +1,44 @@
+name: Something is broken
+description: Tell us what went wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us! **This page is public. Please do not post your license key, order number or email address**, and check screenshots for them too.
+        For anything about a purchase, write to notchibi@taivt.me instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect? A screenshot or a short video helps.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen?
+      placeholder: |
+        1. Open …
+        2. Click …
+  - type: input
+    id: version
+    attributes:
+      label: Version of Notchibi
+      description: In Settings, under About.
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Your Mac and its macOS version
+      placeholder: MacBook Pro 14-inch, macOS 26.1
+    validations:
+      required: true
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send it
+      options:
+        - label: There is no license key, order number or email address in this report.
+          required: true

@@ -1,0 +1,12 @@
+Copyright (c) 2026 the developer of Notchibi. All rights reserved.
+
+Notchibi is proprietary software. This covers the app, its characters, its name
+and logo, and the pictures and texts in this repository. Nothing here is offered
+under an open source license.
+
+Parts made by others keep their own licenses. One is Sparkle, which installs
+updates. Its license is in the app, in Contents/Resources/Sparkle-LICENSE.txt.
+
+You may use the app under the terms at https://notchibi.taivt.me/terms
+
+Questions: notchibi@taivt.me

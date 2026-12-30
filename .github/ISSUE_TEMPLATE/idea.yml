@@ -1,0 +1,19 @@
+name: An idea
+description: A feature, a character or a reaction you would like
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Nice, thank you! **This page is public. Please do not post your license key, order number or email address.**
+        We read every idea but cannot promise to build it.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: When would it help you?

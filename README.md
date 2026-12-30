@@ -1,0 +1,83 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="pictures/logo-dark.svg">
+    <img src="pictures/logo-light.svg" alt="Notchibi" width="320">
+  </picture>
+</p>
+
+<p align="center"><b>Someone cute lives in your notch.</b></p>
+
+Notchibi is a Mac app. A tiny character hangs from the notch on a rope and acts out what your Mac is doing: music, meetings, focus time, battery, Claude Code.
+
+> **Coming soon.** Notchibi is in final testing and not on sale yet. You can meet it on [notchibi.taivt.me](https://notchibi.taivt.me/).
+
+<p align="center"><img src="pictures/notchibi.png" alt="The Notchibi logo: a black notch with eyes and two feet" width="600"></p>
+
+## What it reacts to
+
+| <img src="pictures/dancing.png" alt="Dudu the monkey dances with headphones on" width="174"> | <img src="pictures/meeting.png" alt="Dudu holds up a sign that says 5m" width="174"> | <img src="pictures/focusing.png" alt="Dudu wears glasses and reads a book" width="174"> | <img src="pictures/working.png" alt="Dudu works on a laptop" width="174"> |
+| :---: | :---: | :---: | :---: |
+| **Music**<br>Press play. It dances. | **Meetings**<br>Five minutes to go? It holds up a sign. | **Focus**<br>You focus. It reads. | **Claude Code**<br>Laptop out while a session works, a wave when one needs you. It takes a hook that you copy from Settings. |
+
+It also feels the spark when you plug in, gets heavy eyelids when the battery is low, and brings out a paper fan when the processor has been busy for a while.
+
+## What else is in there
+
+Hover the notch and it opens. There are 23 features, and each has its own switch. Some of them:
+
+- **Music**: what is playing, with previous, pause and next
+- **Calendar**: your next event and a Join button for the video call
+- **Focus timer**, a **quick timer** and **break reminders**
+- **File shelf**: drop files on the notch, drag them out later, or AirDrop them
+- **Claude Code**: up to three sessions, and whether one is working, done or waiting for you, once you have added the hook
+- **Microphone mute**, **sound output**, **color picker** and **keep awake**
+- **Battery, processor, memory, disk and network** at a glance
+- **Hide in video calls**: while a camera is on, the character stays away
+
+## Fifty characters
+
+<p align="center"><img src="pictures/characters.png" alt="Sixteen of the fifty characters, among them a cat, a panda, a ninja, a pirate, an astronaut and an avocado" width="696"></p>
+
+Focus sessions, finished Claude Code tasks, glasses of water and snacks earn points. Points earn levels, and levels earn clothes.
+
+## What you need
+
+- A Mac with Apple silicon
+- macOS 14 or later
+- A notch is the best home for it, but not needed. On other Macs, Notchibi draws an island of its own at the top of the screen.
+
+Music in browsers was tried on macOS 26 only.
+
+## Trial and prices
+
+The first 7 days are free, with no account and no card. Every feature works, with 6 of the 50 characters. After that you pay once. It is not a subscription.
+
+| Plan | Macs | Price |
+| --- | --- | --- |
+| Solo | 1 | $7 |
+| Duo | 2 | $10 |
+| Crew | 5 | $19 |
+
+These are the planned prices in US dollars. Taxes may be added at checkout, depending on your country. See the [prices on the website](https://notchibi.taivt.me/#prices).
+
+## Privacy in short
+
+- No analytics and no account. What Notchibi sees on your Mac stays there.
+- With a license, the app checks the key with [Polar](https://polar.sh), the shop, about once a day. During the trial, Polar gets nothing.
+- Once a day it asks notchibi.taivt.me for a newer version. You can turn that off. You decide when to install one, and the download comes from GitHub.
+
+The [privacy policy](https://notchibi.taivt.me/privacy) has all the details.
+
+## Found a bug? Have an idea?
+
+[Open an issue](https://github.com/thanhtaivtt/notchibi/issues/new/choose) or write to [notchibi@taivt.me](mailto:notchibi@taivt.me).
+
+Issues are public. **Never post your license key**, your order number or your email address there. For anything about a purchase, please use email.
+
+## About this repository
+
+This is the place for the releases of Notchibi and for bug reports. It does not hold the source code. A release marked "Pre-release" is for testing.
+
+Notchibi is proprietary software, made by an independent developer from Vietnam. The app, its characters, name and logo are not open source: see [LICENSE.txt](LICENSE.txt) and the [terms](https://notchibi.taivt.me/terms). Parts made by others, such as [Sparkle](https://sparkle-project.org), which installs updates, keep their own licenses.
+
+<sub>Mac, MacBook, macOS and AirDrop are trademarks of Apple Inc. Claude and Claude Code are trademarks of their owners. Notchibi is not affiliated with, endorsed by or sponsored by any of them.</sub>
