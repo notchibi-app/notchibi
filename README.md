@@ -11,7 +11,7 @@ Notchibi is a Mac app. A tiny character hangs from the notch on a rope and acts 
 
 > **Coming soon.** Notchibi is in final testing and not on sale yet. You can meet it on [notchibi.taivt.me](https://notchibi.taivt.me/).
 
-<p align="center"><img src="pictures/notchibi.png" alt="The Notchibi logo: a black notch with eyes and two feet" width="600"></p>
+<p align="center"><a href="https://notchibi.taivt.me/"><img src="pictures/film.jpg" alt="Watch the film on notchibi.taivt.me: Dudu the monkey opens its mouth wide for a spreadsheet. Beside it: Feed it files." width="640"></a><br><sub>38 seconds, on <a href="https://notchibi.taivt.me/">notchibi.taivt.me</a></sub></p>
 
 ## What it reacts to
 
@@ -26,6 +26,23 @@ Notchibi is a Mac app. A tiny character hangs from the notch on a rope and acts 
 
 It also feels the spark when you plug in, gets heavy eyelids when the battery is low, and brings out a paper fan when the processor has been busy for a while.
 
+## Throw it. Feed it.
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="pictures/throwing-still.webp">
+    <img src="pictures/throwing.webp" alt="A hand grabs Dudu and throws it. It flies on its rope, hits the edge and gets dizzy" width="380">
+  </picture><br><b>Grab it and let go</b><br>It flies, bumps into the edge of the screen and gets dizzy. It is fine.</td>
+<td width="50%" align="center" valign="top">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="pictures/feeding-still.webp">
+    <img src="pictures/feeding.webp" alt="A spreadsheet is dragged to the Trash in the notch. Dudu eats it and says: Mmm, spreadsheet!" width="380">
+  </picture><br><b>Drag a file to the notch</b><br>Keep it on the shelf, AirDrop it, or feed it to your character. Eaten files go to the Trash. For ten seconds, Undo brings them back.</td>
+</tr>
+</table>
+
 ## What else is in there
 
 Hover the notch and it opens. There are 26 features, and each has its own switch. Some of them:
@@ -34,9 +51,10 @@ Hover the notch and it opens. There are 26 features, and each has its own switch
 - **Calendar**: your next event and a Join button for the video call
 - **Focus timer**, a **quick timer** and **break reminders**
 - **Today**: up to five tasks. Tick them off or start a focus session for one. What is left stays for tomorrow
-- **File shelf**: drop files on the notch, drag them out later, or AirDrop them
+- **File shelf**: keep files in the notch, drag them out later, AirDrop them or move them to the Trash
 - **Claude Code**: up to three sessions, and whether one is working, done or waiting for you, once you have added the hook
-- **Microphone mute**, **sound output**, **color picker** and **keep awake**
+- **Microphone mute**, **sound output**, **color picker** and **keep awake**, with a time limit if you like
+- **Keyboard shortcuts** to open the island or add a task
 - **Battery, processor, memory, disk and network** at a glance
 - **Hide in video calls**: while a camera is on, the character stays away
 - **Your Week**: your focus time with a bar for each day, and a picture to share
@@ -65,11 +83,15 @@ Notchibi counts your finished focus sessions, Claude Code turns and glasses of w
 
 Focus sessions, finished Claude Code tasks, glasses of water and snacks earn points. Points earn levels, and levels earn clothes.
 
+## Ten languages
+
+English, Tiếng Việt, 日本語, 한국어, 简体中文, 繁體中文, Español, Português (Brasil), Français and Deutsch. The [website](https://notchibi.taivt.me/) speaks them too.
+
 ## What you need
 
 - A Mac with Apple silicon
 - macOS 14 or later
-- A notch is the best home for it, but not needed. On other Macs, Notchibi draws an island of its own at the top of the screen.
+- A notch is the best home for it, but not needed. On other Macs, Notchibi draws an island of its own at the top of the screen. With several displays you choose where it lives, or it follows the pointer.
 
 Music in browsers was tried on macOS 26 only.
 
