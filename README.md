@@ -11,7 +11,9 @@ Notchibi is a Mac app. A tiny character hangs from the notch on a rope and acts 
 
 > **[Download the latest version](https://github.com/notchibi-app/notchibi/releases/latest)**, open the disk image and drag Notchibi to the Applications folder. The first 7 days are free. More on [notchibi.taivt.me](https://notchibi.taivt.me/).
 
-<p align="center"><a href="https://notchibi.taivt.me/"><img src="pictures/film.jpg" alt="Watch the film on notchibi.taivt.me: Dudu the monkey opens its mouth wide for a spreadsheet. Beside it: Feed it files." width="640"></a><br><sub>40 seconds, on <a href="https://notchibi.taivt.me/">notchibi.taivt.me</a></sub></p>
+https://github.com/user-attachments/assets/1676dc24-7910-410a-9da7-36effde86b72
+
+<p align="center"><sub>40 seconds, with sound. Also on <a href="https://notchibi.taivt.me/">notchibi.taivt.me</a></sub></p>
 
 ## What it reacts to
 
