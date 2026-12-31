@@ -9,7 +9,7 @@
 
 Notchibi is a Mac app. A tiny character hangs from the notch on a rope and acts out what your Mac is doing: music, meetings, focus time, battery, Claude Code.
 
-> **[Download the latest version](https://github.com/thanhtaivtt/notchibi/releases/latest)**, open the disk image and drag Notchibi to the Applications folder. The first 7 days are free. More on [notchibi.taivt.me](https://notchibi.taivt.me/).
+> **[Download the latest version](https://github.com/notchibi-app/notchibi/releases/latest)**, open the disk image and drag Notchibi to the Applications folder. The first 7 days are free. More on [notchibi.taivt.me](https://notchibi.taivt.me/).
 
 <p align="center"><a href="https://notchibi.taivt.me/"><img src="pictures/film.jpg" alt="Watch the film on notchibi.taivt.me: Dudu the monkey opens its mouth wide for a spreadsheet. Beside it: Feed it files." width="640"></a><br><sub>40 seconds, on <a href="https://notchibi.taivt.me/">notchibi.taivt.me</a></sub></p>
 
@@ -117,7 +117,7 @@ The [privacy policy](https://notchibi.taivt.me/privacy) has all the details.
 
 ## Found a bug? Have an idea?
 
-[Open an issue](https://github.com/thanhtaivtt/notchibi/issues/new/choose) or write to [notchibi@taivt.me](mailto:notchibi@taivt.me).
+[Open an issue](https://github.com/notchibi-app/notchibi/issues/new/choose) or write to [notchibi@taivt.me](mailto:notchibi@taivt.me).
 
 Issues are public. **Never post your license key**, your order number or your email address there. For anything about a purchase, please use email.
 
