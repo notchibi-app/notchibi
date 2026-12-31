@@ -7,7 +7,7 @@
 
 <p align="center"><b>Someone cute lives in your notch.</b></p>
 
-Notchibi is a Mac app. A tiny character hangs from the notch on a rope and acts out what your Mac is doing: music, meetings, focus time, battery, Claude Code.
+Notchibi is a Mac app. A tiny character hangs from the notch on a rope and acts out what your Mac is doing: music, meetings, focus time, battery, coding agents.
 
 > **[Download the latest version](https://github.com/notchibi-app/notchibi/releases/latest)**, open the disk image and drag Notchibi to the Applications folder. The first 7 days are free. More on [notchibi.taivt.me](https://notchibi.taivt.me/).
 
@@ -22,7 +22,7 @@ https://github.com/user-attachments/assets/1676dc24-7910-410a-9da7-36effde86b72
 <td width="25%" align="center" valign="top"><img src="pictures/dancing.png" alt="Dudu the monkey dances with headphones on" width="174"><br><b>Music</b><br>Press play. It dances.</td>
 <td width="25%" align="center" valign="top"><img src="pictures/meeting.png" alt="Dudu holds up a sign that says 5m" width="174"><br><b>Meetings</b><br>Five minutes to go? It holds up a sign.</td>
 <td width="25%" align="center" valign="top"><img src="pictures/focusing.png" alt="Dudu wears glasses and reads a book" width="174"><br><b>Focus</b><br>You focus. It reads.</td>
-<td width="25%" align="center" valign="top"><img src="pictures/working.png" alt="Dudu works on a laptop" width="174"><br><b>Claude Code</b><br>Laptop out while a session works, a wave when one needs you.</td>
+<td width="25%" align="center" valign="top"><img src="pictures/working.png" alt="Dudu works on a laptop" width="174"><br><b>Coding agents</b><br>Laptop out while a session works, a wave when Claude Code needs you or Codex asks for approval.</td>
 </tr>
 </table>
 
@@ -54,7 +54,7 @@ Hover the notch and it opens. There are 27 features, and each has its own switch
 - **Focus timer**, a **quick timer** and **break reminders**
 - **Today**: up to five tasks. Tick them off or start a focus session for one. What is left stays for tomorrow
 - **File shelf**: keep files in the notch, drag them out later, AirDrop them or move them to the Trash
-- **Claude Code**: up to three sessions, and whether one is working, done or waiting for you, once you have added the hook
+- **Coding agents**: up to three sessions of Claude Code, Codex, Grok Build (Cursor) and Antigravity, and whether one is working or done, once you have added the hook. You also see when Claude Code needs you and when Codex asks for approval. All but Claude Code are in beta
 - **Microphone mute**, **sound output**, **color picker** and **keep awake**, with a time limit if you like
 - **Keyboard shortcuts** to open the island or add a task
 - **Battery, processor, memory, disk and network** at a glance
@@ -77,13 +77,13 @@ A new level, a finished focus session, New Year or Lunar New Year: a small drago
 
 <p align="center"><img src="pictures/week.png" alt="A picture made by Notchibi with sample numbers: Dudu with a party hat beside 8h 45m of focus, above a bar for each day" width="420"></p>
 
-Notchibi counts your finished focus sessions, Claude Code turns and glasses of water, and draws them with your character. You see the picture first, then copy, save or send it. The counts are only numbers and dates, and they stay on your Mac. The numbers here are samples.
+Notchibi counts your finished focus sessions, turns of coding agents and glasses of water, and draws them with your character. You see the picture first, then copy, save or send it. The counts are only numbers and dates, and they stay on your Mac. The numbers here are samples.
 
 ## Fifty characters
 
 <p align="center"><img src="pictures/characters.png" alt="Sixteen of the fifty characters, among them a cat, a panda, a ninja, a pirate, an astronaut and an avocado" width="696"></p>
 
-Focus sessions, finished Claude Code tasks, glasses of water and snacks earn points. Points earn levels, and levels earn clothes.
+Focus sessions, finished tasks of coding agents, glasses of water and snacks earn points. Points earn levels, and levels earn clothes.
 
 ## Ten languages
 
@@ -129,4 +129,4 @@ This is the place for the releases of Notchibi and for bug reports. It does not 
 
 Notchibi is proprietary software, made by an independent developer from Vietnam. The app, its characters, name and logo are not open source: see [LICENSE.txt](LICENSE.txt) and the [terms](https://notchibi.taivt.me/terms). Parts made by others, such as [Sparkle](https://sparkle-project.org), which installs updates, keep their own licenses.
 
-<sub>Mac, MacBook, macOS and AirDrop are trademarks of Apple Inc. Claude and Claude Code are trademarks of their owners. Notchibi is not affiliated with, endorsed by or sponsored by any of them.</sub>
+<sub>Mac, MacBook, macOS and AirDrop are trademarks of Apple Inc. Claude, Claude Code, Codex, Grok Build (Cursor) and Antigravity are trademarks of their owners. Notchibi is not affiliated with, endorsed by or sponsored by any of them.</sub>
