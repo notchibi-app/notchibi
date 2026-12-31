@@ -9,11 +9,9 @@
 
 Notchibi is a Mac app. A tiny character hangs from the notch on a rope and acts out what your Mac is doing: music, meetings, focus time, battery, Claude Code.
 
-> **Coming soon.** Notchibi is in final testing and not on sale yet. You can meet it on [notchibi.taivt.me](https://notchibi.taivt.me/).
+> **[Download the latest version](https://github.com/thanhtaivtt/notchibi/releases/latest)**, open the disk image and drag Notchibi to the Applications folder. The first 7 days are free. More on [notchibi.taivt.me](https://notchibi.taivt.me/).
 
-https://github.com/user-attachments/assets/73b5f166-61f7-4d16-bd0d-100b0b9470e6
-
-<p align="center"><sub>38 seconds, with sound. Also on <a href="https://notchibi.taivt.me/">notchibi.taivt.me</a></sub></p>
+<p align="center"><a href="https://notchibi.taivt.me/"><img src="pictures/film.jpg" alt="Watch the film on notchibi.taivt.me: Dudu the monkey opens its mouth wide for a spreadsheet. Beside it: Feed it files." width="640"></a><br><sub>40 seconds, on <a href="https://notchibi.taivt.me/">notchibi.taivt.me</a></sub></p>
 
 ## What it reacts to
 
@@ -47,7 +45,7 @@ It also feels the spark when you plug in, gets heavy eyelids when the battery is
 
 ## What else is in there
 
-Hover the notch and it opens. There are 26 features, and each has its own switch. Some of them:
+Hover the notch and it opens. There are 27 features, and each has its own switch. Some of them:
 
 - **Music**: what is playing, with previous, pause and next
 - **Calendar**: your next event and a Join button for the video call
@@ -107,7 +105,7 @@ The first 7 days are free, with no account and no card. Every feature works, wit
 | Duo | 2 | $10 |
 | Crew | 5 | $19 |
 
-These are the planned prices in US dollars. Taxes may be added at checkout, depending on your country. See the [prices on the website](https://notchibi.taivt.me/#prices).
+Prices are in US dollars. Depending on your country, tax is included or added at checkout. You see the total before you pay. See the [prices on the website](https://notchibi.taivt.me/#prices).
 
 ## Privacy in short
 
