@@ -58,7 +58,8 @@ Hover the notch and it opens. There are 27 features, and each has its own switch
 - **Microphone mute**, **sound output**, **color picker** and **keep awake**, with a time limit if you like
 - **Keyboard shortcuts** to open the island or add a task
 - **Battery, processor, memory, disk and network** at a glance
-- **Hide in video calls**: while a camera is on, the character stays away
+- **Hide in video calls**: while a camera is on, the character stays away. If you like, also while a microphone is in use
+- **Your own character**: put one together in Settings, or [describe it to your AI assistant](character-mcp.md). Making one is free, hanging it from the notch comes with a license
 - **Your Week**: your focus time with a bar for each day, and a picture to share
 - **Dragon Lap**: a small dragon for big moments
 
